@@ -62,7 +62,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "27.0.0"
+	default = "26.6.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
